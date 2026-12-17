@@ -5,7 +5,7 @@
   <link href="/feeds/david_wesst" rel="self" type="application/atom+xml"/>
   <link href="https://westerndevs.com" rel="alternate" type="application/atom+xml"/>
   
-  <updated>2026-12-02T17:00:00.000Z</updated>
+  <updated>2026-12-16T17:00:00.000Z</updated>
   <id>https://westerndevs.com/</id>
   
   <author>
@@ -15,6 +15,44 @@
   </author>
   
   <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title type="html">My Plan Broke. Now What?</title>
+    <link href="https://westerndevs.com/gamedev/david-wesst-my-plan-broke-now-what/" rel="alternate" type="text/html"/>
+    <id>https://westerndevs.com/gamedev/david-wesst-my-plan-broke-now-what/</id>
+    <published>2026-12-16T17:00:00.000Z</published>
+    <updated>2026-12-16T17:00:00.000Z</updated>
+	<author>
+	
+	  
+	  <name>David Wesst</name>
+	  <email>questions@davidwesst.com</email>
+	
+	  <uri>https://westerndevs.com</uri>
+	</author>
+    
+    <content type="html"><![CDATA[<iframe src="https://www.youtube.com/embed/5y2PFf5zCjY" title="Watch My Plan Broke. Now What? on YouTube" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" style="display:block;width:100%;aspect-ratio:16/9;border:0"></iframe><p><a href="https://www.youtube.com/watch?v=5y2PFf5zCjY" target="_blank" rel="noopener">Watch on YouTube</a></p><p>I had a plan for getting Project Passenger in front of players. Then Steam canceled February’s Next Fest, and I spent a couple of days rethinking my plans for June. I take the new boarding scenario for a spin and talk through what I want to figure out before putting all my eggs in that Steam basket.</p>]]></content>
+    
+    <summary type="html">
+    
+      I had a plan for getting Project Passenger in front of players. Then Steam canceled February’s Next Fest, and I spent a couple of days rethinking my plans for June. I take the…
+    
+    </summary>
+    
+      <category term="gamedev" scheme="https://westerndevs.com/categories/gamedev/"/>
+    
+    
+      <category term="gamedev" scheme="https://westerndevs.com/tags/gamedev/"/>
+    
+      <category term="devlog" scheme="https://westerndevs.com/tags/devlog/"/>
+    
+      <category term="game-development" scheme="https://westerndevs.com/tags/game-development/"/>
+    
+      <category term="video" scheme="https://westerndevs.com/tags/video/"/>
+    
+      <category term="project-passenger" scheme="https://westerndevs.com/tags/project-passenger/"/>
+    
+  </entry>
   
   <entry>
     <title type="html">Balancing BizDev with DevDev (not a typo)</title>
@@ -313,7 +351,7 @@
     <link href="https://westerndevs.com/musings/defining-problem-before-the-soltuion/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/musings/defining-problem-before-the-soltuion/</id>
     <published>2023-01-27T23:24:33.221Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.080Z</updated>
 	<author>
 	
 	  
@@ -351,7 +389,7 @@
     <link href="https://westerndevs.com/coding/problem-solution/docker-build-hangs-on-apt-key-in-wsl2/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/coding/problem-solution/docker-build-hangs-on-apt-key-in-wsl2/</id>
     <published>2023-01-12T02:43:58.005Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -393,7 +431,7 @@
     <link href="https://westerndevs.com/musings/highlight-reel-for-2022/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/musings/highlight-reel-for-2022/</id>
     <published>2023-01-05T21:47:02.098Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -435,7 +473,7 @@
     <link href="https://westerndevs.com/_/speaking-at-tech-events-helps-you-grow/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/speaking-at-tech-events-helps-you-grow/</id>
     <published>2022-12-20T21:59:37.185Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -473,7 +511,7 @@
     <link href="https://westerndevs.com/_/docker-desktop-is-not-docker-engine/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/docker-desktop-is-not-docker-engine/</id>
     <published>2022-12-14T02:28:36.457Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -509,7 +547,7 @@
     <link href="https://westerndevs.com/_/prairie-dev-con-2022-takeaways/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/prairie-dev-con-2022-takeaways/</id>
     <published>2022-12-07T20:37:20.777Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -551,7 +589,7 @@
     <link href="https://westerndevs.com/_/open-graph-tools-and-resources-for-web-nerds/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/open-graph-tools-and-resources-for-web-nerds/</id>
     <published>2022-12-01T09:18:34.509Z</published>
-    <updated>2026-12-16T16:19:20.649Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -589,7 +627,7 @@
     <link href="https://westerndevs.com/_/does-gdpr-apply-to-personal-websites/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/does-gdpr-apply-to-personal-websites/</id>
     <published>2022-11-19T01:10:07.083Z</published>
-    <updated>2026-12-16T16:19:20.648Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -627,7 +665,7 @@
     <link href="https://westerndevs.com/_/how-much-is-enough-documentation/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/how-much-is-enough-documentation/</id>
     <published>2022-11-10T22:00:00.000Z</published>
-    <updated>2026-12-16T16:19:20.648Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -667,7 +705,7 @@
     <link href="https://westerndevs.com/_/how-to-fork-like-a-boss/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/_/how-to-fork-like-a-boss/</id>
     <published>2022-11-02T21:00:00.000Z</published>
-    <updated>2026-12-16T16:19:20.648Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -701,7 +739,7 @@
     <link href="https://westerndevs.com/finding-inspiration/i-can-teach-your-dog-quantum-physics/" rel="alternate" type="text/html"/>
     <id>https://westerndevs.com/finding-inspiration/i-can-teach-your-dog-quantum-physics/</id>
     <published>2021-06-28T16:00:00.000Z</published>
-    <updated>2026-12-16T16:19:20.648Z</updated>
+    <updated>2026-12-17T16:57:43.079Z</updated>
 	<author>
 	
 	  
@@ -731,44 +769,6 @@
       <category term="book" scheme="https://westerndevs.com/tags/book/"/>
     
       <category term="Mark Russinovich" scheme="https://westerndevs.com/tags/Mark-Russinovich/"/>
-    
-  </entry>
-  
-  <entry>
-    <title type="html">What Value Does Making Content Bring to Me? (not a typo)</title>
-    <link href="https://westerndevs.com/inner-monologue/what-value-does-making-content-bring-to-me/" rel="alternate" type="text/html"/>
-    <id>https://westerndevs.com/inner-monologue/what-value-does-making-content-bring-to-me/</id>
-    <published>2021-06-17T16:00:00.000Z</published>
-    <updated>2026-12-16T16:19:20.648Z</updated>
-	<author>
-	
-	  
-	  <name>David Wesst</name>
-	  <email>questions@davidwesst.com</email>
-	
-	  <uri>https://westerndevs.com</uri>
-	</author>
-    
-    <content type="html"><![CDATA[<p><img src="/images/2021-06-17-what-value-does-making-content-bring-to-me/rob-schreckhise-8zdEgWg5JAA-unsplash_altered.jpg" alt="A gorilla with in a pose that denotes they're thinking"></p><p>That's not to say the content should provide value to the reader, also known as you, but it's still a very important question to answer.</p><p>With the reboot of my blog and getting back into social media, this has become the first question I ask myself before writing a post, or planning a livestream, or scripting a video, or even saving a link. It's selfish, but if the post isn't valuable to me, then why would it be valuable to you?</p><p>In my previous professional life, the content I created with exclusively for the readers and for Microsoft. I made content, they awarded me an MVP award with some great perks, an awesome community, but it lead to an unforeseen need to be validated and rewarded for my content,  which I wrote about recently <a href="https://www.davidwesst.com/blog/my-secret-addiction-to-likes/" target="_blank" rel="noopener">LINK</a>. It was a good deal and made sense at the time. But that was then, and this is now. Now when I look at creating content, first person it needs to bring value to is me.</p><h2>So why bother blogging at all?</h2><p>I didn't.</p><p>At least I didn't for a few years and just left my blog and website to be a development science experiment. Reason being, I didn't know the value the blog could bring me.</p><p>I'll leave the numerous self-driven arguments and half baked reasons I tried to give myself out of it, but ultimately it didn't make a lot of sense to keep on blogging.</p><p>Until it did again.</p><h2>Sharing my Self-Retrospectives</h2><p>Even though I stopped blogging and stopped doing my annual self retrospectives (like this one from 2014: <a href="https://www.davidwesst.com/blog/highlight-reel-for-2014/" target="_blank" rel="noopener">LINK</a> and this one from 2015 <a href="https://www.davidwesst.com/blog/highlight-reel-for-2015/" target="_blank" rel="noopener">LINK</a>) the self-reflective process never stopped. Rather, my the self-retrospectives evolved into smaller chunks of thought that I would or share with trusted friends or family to get opinions on the deep thoughts from this inner monologue I maintained.</p><p>Then a pandemic started and I was unable to share, at least not with the frequency and ease that I used to.</p><h2>The Absence of Validation</h2><p><img src="/images/2021-06-17-what-value-does-making-content-bring-to-me/drahomir-posteby-mach-__Hw50q04FI-unsplash_updated.jpg" alt="Black and white image of the word 'yes' drawn in sand"></p><p>It's the inability to share the way I was used to got me thinking differently. I started to realize that sharing was my way to get approval and a pat on the head for an idea. I didn't need to take action with my website or my social media presence, because I already had a bunch of people tell me it was a good idea. Why bother doing it when I already got it validated?</p><p>And so I tested my theory and stopped sharing my ideas on social media. Not long after that, I stopped sharing my ideas with my trusted friends virtually (unless I had something to show, which I never did) not because I didn't want to, but because I needed to learn to do this for myself.</p><p><em>For me.</em></p><p>This means I am the first validator of the idea, and ultimately gives me that first bit of validation to approve my time investment into it. Of course the catch is, if I want futher validation, I suppose I should validate my own feelings first to make sure I'm right.</p><h2>If its valuable to me, then it'll be valuable to someone else (TL;DR;)</h2><p>Time is my most important asset. For that reason, the first question I ask the question: &quot;What value does <idea> it bring to me?&quot; as I need to decide if the idea is worth investing my time on it. If I don't see the value in it, the idea might not be bad, but it's just not for me. My time is better spent on an idea, post, or science experiment that I think will bring me value first.</p><p>Because if it brings me value, then there it will probably bring value to someone else out there on the internet.</p><p>Thanks for playing.</p><p>~ DW</p><hr><h5>Photo Credit</h5><p>Photo by <a href="https://unsplash.com/@robschreckhise?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener">Rob Schreckhise</a> on <a href="https://unsplash.com/s/photos/thinking?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener">Unsplash</a></p><p>Photo by <a href="https://unsplash.com/@postebymach?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener">Drahomír Posteby-Mach</a> on <a href="https://unsplash.com/s/photos/approved?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener">Unsplash</a></p>]]></content>
-    
-    <summary type="html">
-    
-      I realize it&#39;s a selfish question, but if the post isn&#39;t valuable to me then why would it be valuable to you?
-    
-    </summary>
-    
-      <category term="inner monologue" scheme="https://westerndevs.com/categories/inner-monologue/"/>
-    
-    
-      <category term="blog" scheme="https://westerndevs.com/tags/blog/"/>
-    
-      <category term="defining value" scheme="https://westerndevs.com/tags/defining-value/"/>
-    
-      <category term="content creation" scheme="https://westerndevs.com/tags/content-creation/"/>
-    
-      <category term="self-retrospective" scheme="https://westerndevs.com/tags/self-retrospective/"/>
-    
-      <category term="validation" scheme="https://westerndevs.com/tags/validation/"/>
     
   </entry>
   
